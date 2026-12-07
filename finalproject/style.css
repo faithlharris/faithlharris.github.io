@@ -1,0 +1,93 @@
+
+/* General page styling */
+body {
+    background-color: white;
+    color: #303B49;
+    font-family: Georgia, serif;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid #DCEAF6;
+}
+
+header h1 {
+    color: #17365D;
+    font-family: "Times New Roman", serif;
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+header h4 {
+    color: #3976A8;
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+header img {
+    width: 80%;
+    max-width: 720px;
+    border-radius: 6px;
+}
+
+header p {
+    color: #71869D;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Main article */
+main {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Flourish charts */
+.flourish-embed {
+    margin: 35px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #F1F6FB;
+    border-top: 3px solid #DCEAF6;
+    text-align: center;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+footer h2 {
+    color: #17365D;
+}
+
+footer a {
+    color: #3976A8;
+    text-decoration: none;
+}
+
+/* Mobile formatting */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main p {
+        font-size: 16px;
+    }
+
+    header img {
+        width: 100%;
+    }
+}
